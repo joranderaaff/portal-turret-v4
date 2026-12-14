@@ -77,6 +77,8 @@ STEP file contains all 3D printed parts.
 
 ## Electronics
 
+<img src="images/schematic.png" alt="PCB 1" height="400">
+
 Gerber files are included. Order from your favorite PCB manufacturer.
 
 | Notes | Images |
